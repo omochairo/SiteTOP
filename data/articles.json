@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-23",
-  "totalPosts": 856,
+  "updatedAt": "2026-11-30",
+  "totalPosts": 864,
   "events": {
     "oshogatsu": [
       {
@@ -68,19 +68,11 @@
     ],
     "nyugaku": [
       {
-        "id": 7953,
-        "title": "ランドセルリメイク後悔する人の共通点は？100人の失敗談で判明",
-        "url": "https://omcha.jp/randoseru-remake-koukai/",
-        "date": "2025-10-05",
-        "modified": "2026-10-26",
-        "image": "https://omcha.jp/wp-content/uploads/2025/10/image-21-768x611.png"
-      },
-      {
         "id": 11374,
         "title": "【ラン活】ランドセルおすすめ完全ガイド！エンジニアが教える「軽さ・素材」の正解スペックと失敗しない選び方",
         "url": "https://omcha.jp/randoseru-guide/",
         "date": "2026-09-09",
-        "modified": "2026-09-09",
+        "modified": "2026-11-24",
         "image": "https://omcha.jp/wp-content/uploads/2026/01/image-7-768x405.png"
       },
       {
@@ -88,8 +80,16 @@
         "title": "ランドセルラックスリム型は後悔する？子育てママが徹底調査した選び方",
         "url": "https://omcha.jp/randoseru-rack-slim-regret/",
         "date": "2026-03-29",
-        "modified": "2026-03-29",
+        "modified": "2026-11-24",
         "image": "https://omcha.jp/wp-content/uploads/2026/03/image-35-768x425.png"
+      },
+      {
+        "id": 7953,
+        "title": "ランドセルリメイク後悔する人の共通点は？100人の失敗談で判明",
+        "url": "https://omcha.jp/randoseru-remake-koukai/",
+        "date": "2025-10-05",
+        "modified": "2026-10-26",
+        "image": "https://omcha.jp/wp-content/uploads/2025/10/image-21-768x611.png"
       },
       {
         "id": 11321,
@@ -299,20 +299,20 @@
     ],
     "keiro": [
       {
+        "id": 6032,
+        "title": "孫の誕生日プレゼント何歳まであげる？祖父母の悩み解決ガイド｜やめどき・現金相場・迷惑にならない秘訣",
+        "url": "https://omcha.jp/mago_present_nansaimade/",
+        "date": "2025-07-21",
+        "modified": "2026-11-24",
+        "image": "https://omcha.jp/wp-content/uploads/2025/07/image-130-768x355.png"
+      },
+      {
         "id": 10871,
         "title": "【全年齢】子供の誕生日プレゼントおすすめ完全ガイド！1歳〜小学生の「絶対に外さない」選び方と孫へのギフト",
         "url": "https://omcha.jp/kids-birthday-gift-summary/",
         "date": "2026-10-14",
         "modified": "2026-10-14",
         "image": "https://omcha.jp/wp-content/uploads/2025/12/image-103-768x589.png"
-      },
-      {
-        "id": 6032,
-        "title": "孫の誕生日プレゼント何歳まであげる？祖父母の悩み解決ガイド｜やめどき・現金相場・迷惑にならない秘訣",
-        "url": "https://omcha.jp/mago_present_nansaimade/",
-        "date": "2025-07-21",
-        "modified": "2025-10-05",
-        "image": "https://omcha.jp/wp-content/uploads/2025/07/image-130-768x355.png"
       }
     ],
     "undokai": [
@@ -362,11 +362,19 @@
     "shichigosan": [],
     "christmas": [
       {
+        "id": 9188,
+        "title": "【2歳クリスマスプレゼント】買ってよかった！長く遊べる知育玩具＆人気おもちゃランキング2026",
+        "url": "https://omcha.jp/christmas-present-2years-ranking/",
+        "date": "2026-10-03",
+        "modified": "2026-11-25",
+        "image": "https://omcha.jp/wp-content/uploads/2025/11/image-107-300x170.png"
+      },
+      {
         "id": 16912,
         "title": "小学生のクリスマスプレゼント8選｜小1〜小6学年別・男子女子",
         "url": "https://omcha.jp/christmas-present-elementary-ranking/",
         "date": "2026-11-10",
-        "modified": "2026-11-10",
+        "modified": "2026-11-24",
         "image": "https://omcha.jp/wp-content/uploads/2026/10/christmas-present-elementary-ranking-20261016_132313527_ios-768x576.jpg"
       },
       {
@@ -400,14 +408,6 @@
         "date": "2026-10-16",
         "modified": "2026-10-16",
         "image": "https://omcha.jp/wp-content/uploads/2025/12/image-1-768x397.png"
-      },
-      {
-        "id": 9324,
-        "title": "【2026年版】クリスマスツリー卓上・小さめ・ミニおすすめ6選！子供と飾る？おしゃれに置く？",
-        "url": "https://omcha.jp/tabletop-christmas-tree-recommend/",
-        "date": "2026-10-04",
-        "modified": "2026-10-04",
-        "image": "https://omcha.jp/wp-content/uploads/2025/12/image-11-768x424.png"
       }
     ],
     "osouji": [
